@@ -1,0 +1,67 @@
+
+/* 1. Global styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #142c55;
+  background: #f5f7fc;
+}
+
+/* 2. Navigation bar */
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 8%;
+  background: white;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+nav h2 {
+  margin-right: auto;
+  color: #173b7a;
+}
+
+nav a {
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
+}
+
+/* 3. Main content */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+main h1 {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+main > p {
+  color: #64748b;
+  font-size: 18px;
+}
+
+/* 4. Mobile screens */
+@media (max-width: 600px) {
+  nav {
+    padding: 16px;
+    gap: 15px;
+  }
+
+  main {
+    padding: 48px 20px;
+  }
+
+  main h1 {
+    font-size: 32px;
+  }
+
+}

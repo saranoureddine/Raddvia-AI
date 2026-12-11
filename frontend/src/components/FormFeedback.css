@@ -1,0 +1,75 @@
+
+.form-alert {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  margin: 16px 0;
+  border: 1px solid;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.form-alert--error {
+  background: #fff0f1;
+  border-color: #f0a0a7;
+  color: #b42332;
+}
+
+.form-alert--success {
+  background: #ecfdf3;
+  border-color: #a6e4be;
+  color: #177245;
+}
+
+.form-alert__icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  color: white;
+  background: #dc3545;
+  font-weight: bold;
+}
+
+.form-alert--success .form-alert__icon {
+  background: #168650;
+}
+
+.form-alert__message {
+  flex: 1;
+  font-weight: 500;
+}
+
+.form-alert__close {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 25px;
+  line-height: 1;
+  padding: 0 3px;
+}
+
+.form-field-error {
+  margin: 5px 0 10px;
+  color: #d52b3d;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.form-input--error {
+  border: 1.5px solid #e03e4e !important;
+  background-color: #fff4f4 !important;
+}
+
+.form-input--error:focus {
+  outline: 2px solid rgba(224, 62, 78, 0.2);
+  outline-offset: 1px;
+}

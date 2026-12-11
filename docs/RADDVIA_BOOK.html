@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raddvia AI · My Project Book</title>
+<style>
+:root{color-scheme:light;--ink:#202638;--muted:#4e5974;--paper:#fffdfa;--line:#dcdfe8;--blue:#244ea0;--light:#edf3ff;--navy:#17284d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.68 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.18em}a:focus-visible{outline:3px solid #e6a540;outline-offset:4px}h1,h2,h3{font-family:Georgia,serif;line-height:1.13;margin:0;color:var(--navy);text-wrap:balance}h4{font-size:.9rem;margin:1.2rem 0 .28rem;color:var(--navy)}p{margin:.3rem 0 1rem}code,.tree{font-family:Consolas,"Courier New",monospace}p code,li code,td code{color:#183967;background:#edf1f8;border-radius:.2em;padding:.08em .23em;overflow-wrap:anywhere}pre{background:#142343;color:#edf3ff;padding:1rem 1.2rem;border-radius:.65rem;overflow:auto;font-size:.9rem;line-height:1.55}pre code{overflow-wrap:normal}.cover{position:relative;isolation:isolate;overflow:hidden;min-height:min(82vh,51rem);color:#eef4ff;background:linear-gradient(145deg,#102142 15%,#203c77 75%,#34549e);display:grid;align-items:center;padding:clamp(2rem,8vw,7rem)}.cover-inner{position:relative;z-index:1;max-width:58rem;margin:auto;width:100%}.cover h1{color:white;font-size:clamp(3.8rem,10vw,9.2rem);letter-spacing:-.064em}.cover .kicker{color:#ffd68c}.subtitle{font:clamp(1.5rem,3vw,2.55rem)/1.25 Georgia,serif;margin:.4rem 0 1rem}.cover p:last-of-type{max-width:33rem}.cover a{color:#12234b;background:#ffd68c;padding:.65rem 1rem;border-radius:.3rem;display:inline-block;font-weight:700}.cover-art{position:absolute;width:min(50vw,40rem);aspect-ratio:1.2;right:-7%;top:14%;transform:rotate(-17deg);border:1px solid #acc6fb55;border-radius:14%;background:linear-gradient(130deg,#adc8fe26,#adc8fe03);box-shadow:2rem 2rem 0 #789fdf19,4rem 4rem 0 #789fdf10}.cover-art::after{content:"";position:absolute;inset:9%;border:1px solid #acc6fb55;border-radius:inherit;background:linear-gradient(145deg,transparent 49.7%,#acc6fb55 50%,transparent 50.4%),linear-gradient(215deg,transparent 49.7%,#acc6fb55 50%,transparent 50.4%)}
+main,.contents,footer{max-width:66rem;margin:auto;padding-inline:clamp(1.1rem,5vw,3.8rem)}.contents{padding-block:3.2rem}.contents h2,.chapter h2{font-size:clamp(2.2rem,5vw,3.8rem)}.contents>ol{columns:2;column-gap:3rem;padding-left:1.7rem}.contents li{break-inside:avoid;padding:.14rem 0}.contents>ol>li{margin-bottom:.65rem;font-weight:700}.contents ul{list-style:none;padding-left:0;font-weight:400;font-size:.91rem}.chapter{padding:3rem 0;border-top:1px solid var(--line)}.kicker{font-size:.74rem;text-transform:uppercase;letter-spacing:.17em;font-weight:750;color:#355f9c}.chapter header{margin-bottom:1.25rem}.chapter>p,.lesson>p,.lesson aside{max-width:77ch}.lesson{margin-top:2.6rem}.lesson h3{font-size:clamp(1.65rem,3.2vw,2.3rem);border-bottom:1px solid var(--line);padding-bottom:.35rem}.example,.flow span,.tree{background:var(--light);border:1px solid #d9e4ff;border-radius:.5rem;padding:.78rem 1rem}.flow{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:1rem 0;font-size:.91rem;font-weight:650}.flow span:not(:last-child)::after{content:" →";color:var(--blue)}.tree{line-height:1.65;overflow-wrap:anywhere;font-size:.89rem}.walk li{padding-left:.2rem;margin:.28rem 0}.lesson aside{border-left:.26rem solid #c28b32;background:#fff7e6;padding:.65rem 1rem;margin:1rem 0}.lesson aside h4,.lesson aside p{margin:.1rem 0}.back{display:inline-block;margin-top:1rem}table{width:100%;border-collapse:collapse;font-size:.94rem;margin:1.2rem 0;overflow-wrap:anywhere}td,th{border:1px solid var(--line);padding:.6rem;text-align:left;vertical-align:top}th{background:var(--light);color:var(--navy)}footer{padding-bottom:2rem;color:var(--muted)}:target{scroll-margin-top:1rem}
+@media(max-width:650px){.contents>ol{columns:1}.cover-art{opacity:.52}body{font-size:1rem}td,th{padding:.38rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{margin:16mm}
+@media print{body{background:white;color:#111;font-size:10.5pt}.cover{background:white;color:#111;min-height:0;padding:30mm 0;break-after:page}.cover h1,.cover .kicker{color:#17284d}.cover a,.back,.cover-art{display:none}.contents{padding:0;break-after:page}.chapter{break-before:page;padding-block:0;border:0}.chapter h2{font-size:29pt}main,.contents,footer{max-width:none;padding-inline:0}h2,h3,h4{break-after:avoid}pre{background:#f2f2f2;color:#111;white-space:pre-wrap;overflow-wrap:anywhere;font-size:9pt}tr{break-inside:avoid}a{color:#111;text-decoration:none}}
+</style>
+</head>
+<body>
+<header class="cover"><div class="cover-art" aria-hidden="true"></div><div class="cover-inner">
+<p class="kicker">Personal project book</p><h1>Raddvia AI</h1><p class="subtitle">How my application fits together</p>
+<p>Read the code you already have, follow a form from screen to storage, and learn how to rebuild each piece yourself.</p><a href="#contents">Open the table of contents</a></div></header>
+<nav class="contents" id="contents" aria-label="Table of contents"><p class="kicker">Reading guide</p><h2>Contents</h2><p>Start at Chapter 1. Return here from any chapter to follow a file or concept directly.</p><ol><li><a href="#c1">Understanding the complete application</a><ul><li><a href="#c1-1">Two sides of Raddvia</a></li><li><a href="#c1-2">What you have today</a></li></ul></li>
+<li><a href="#c2">Project structure and folders</a><ul><li><a href="#c2-1">Folders, packages and file responsibilities</a></li><li><a href="#c2-2">Frontend tools and shared assets</a></li></ul></li>
+<li><a href="#c3">Python and FastAPI foundations</a><ul><li><a href="#c3-1">Inputs, functions, classes and imports</a></li><li><a href="#c3-2">What starts FastAPI</a></li></ul></li>
+<li><a href="#c4">Routers, requests, and responses</a><ul><li><a href="#c4-1">The auth router</a></li><li><a href="#c4-2">Reading the request and returning a result</a></li></ul></li>
+<li><a href="#c5">Database architecture</a><ul><li><a href="#c5-1">Database, table, row and key</a></li><li><a href="#c5-2">Creating tables</a></li></ul></li>
+<li><a href="#c6">Base, Models, Schemas, Engine, and Session</a><ul><li><a href="#c6-1">Engine and Base</a></li><li><a href="#c6-2">Model and mapped columns</a></li><li><a href="#c6-3">Schema and Pydantic BaseModel</a></li><li><a href="#c6-4">Database session and transaction</a></li></ul></li>
+<li><a href="#c7">Signup and Login</a><ul><li><a href="#c7-1">Signup form</a></li><li><a href="#c7-2">Password hashing and verification</a></li><li><a href="#registration-service">Registration service</a></li><li><a href="#c7-3">Login screen and authentication</a><ul><li><a href="#login-render">Read the browser location before using it</a></li></ul></li><li><a href="#login-api">Login API and signed access tokens</a></li></ul></li>
+<li><a href="#c8">React components, props, and state</a><ul><li><a href="#c8-1">Components, JSX and props</a></li><li><a href="#c8-2">State, change, and submit events</a></li></ul></li>
+<li><a href="#c9">React Router and frontend pages</a><ul><li><a href="#c9-1">Mounting the app and selecting a page</a></li><li><a href="#c9-2">Landing sections and navigation</a></li></ul></li>
+<li><a href="#c10">Communication between React and FastAPI</a><ul><li><a href="#c10-1">A future signup request</a></li></ul></li>
+<li><a href="#c11">How the project's features work together</a><ul><li><a href="#c11-1">Tracing ownership of a change</a></li></ul></li>
+<li><a href="#c12">How I could rebuild Raddvia AI independently</a><ul><li><a href="#c12-1">What is required and what you can choose</a></li><li><a href="#c12-2">Keeping this book current</a></li></ul></li></ol></nav>
+<main><section class="chapter" id="c1">
+<header><p class="kicker">Chapter 01</p><h2>Understanding the complete application</h2></header><p>Start with something you can see. Open the landing page and click its main <strong>Get Started</strong> button. You reach a signup form. After valid input, the form reports that backend signup is still disconnected. That message is the boundary between the part you can use today and the backend pieces you have already prepared.</p><div class="flow"><span>Browser</span><span>React pages</span><span>Local form feedback</span></div><div class="flow"><span>Table setup script</span><span>SQLAlchemy</span><span>SQLite users table</span></div>
+<section class="lesson" id="c1-1"><h3>Two sides of Raddvia</h3>
+<h4>What is it?</h4><p>The frontend is the part running in the browser. The backend is Python code intended to receive requests and work with shared data.</p>
+<h4>Why do we need it?</h4><p>The browser can show a form immediately. A backend can enforce account rules and save data beyond a browser refresh.</p>
+<h4>How does it work?</h4><p class="example">A user types in a React field → React updates that screen. A future backend request would cross from the browser to FastAPI over HTTP.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/src/Pages/Signup.jsx</code> and <code>backend/main.py</code>.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Follow the route to the signup component, then search its submit handler for a network request. Read the Python startup imports separately.</p>
+<aside><h4>Common confusions</h4><p>Opening <code>/signup</code> proves the page route works. The browser's success message describes local validation, so it cannot establish that a database row exists.</p></aside></section>
+<section class="lesson" id="c1-2"><h3>What you have today</h3>
+<h4>What is it?</h4><p>The build includes visible pages and several backend building blocks.</p>
+<h4>Why do we need it?</h4><p>This inventory helps you pick the first missing step instead of building the same piece twice.</p>
+<h4>How does it work?</h4><p class="example">Landing, signup and login screens → present. The signup and login APIs, user table, request schemas and password helpers are in place. The React forms call those APIs. Keeping users signed in across requests is planned.</p>
+<h4>Where is it in my project?</h4><p>Read <a href="#c6">the database pieces</a> and <a href="#c7">the form handlers</a>. The local SQLite file was checked read-only for table structure; no user records were inspected.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Recreate the smallest working path first. Keep separate checkpoints for rendering, validating, saving, and authenticating.</p>
+<aside><h4>Common confusions</h4><p>The dashboard is a static image. The inbox, provider connections, reminders and AI replies are described by the interface. Their live behavior is future work.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c2">
+<header><p class="kicker">Chapter 02</p><h2>Project structure and folders</h2></header><div class="tree">backend/<br>├── main.py<br>├── create_tables.py<br>└── app/<br>&nbsp;&nbsp;&nbsp;├── core/ · security.py, tokens.py<br>&nbsp;&nbsp;&nbsp;├── database/ · base.py, session.py<br>&nbsp;&nbsp;&nbsp;├── models/ · user.py<br>&nbsp;&nbsp;&nbsp;├── routers/ · auth.py, home.py, emails.py<br>&nbsp;&nbsp;&nbsp;├── schemas/ · auth.py<br>&nbsp;&nbsp;&nbsp;└── services/ · auth.py<br>frontend/<br>├── index.html, package.json, package-lock.json<br>├── vite.config.js, eslint.config.js<br>└── src/ · main.jsx, App.jsx, index.css<br>&nbsp;&nbsp;&nbsp;├── Pages/ · screens and page styles<br>&nbsp;&nbsp;&nbsp;├── components/ · Navbar and FeatureCard<br>&nbsp;&nbsp;&nbsp;└── assets/ · dashboard and auth artwork<br>docs/<br>└── RADDVIA_BOOK.html</div>
+<section class="lesson" id="c2-1"><h3>Folders, packages and file responsibilities</h3>
+<h4>What is it?</h4><p>A directory groups files. A Python module is importable code, often in one file. A Python package groups modules under a shared name.</p>
+<h4>Why do we need it?</h4><p>File locations make it easier to predict where to look for one kind of change.</p>
+<h4>How does it work?</h4><p class="example"><code>app → models → user</code> reads as a folder, a subfolder and a Python file.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/__init__.py</code> and the <code>__init__.py</code> files under <code>core</code>, <code>database</code>, <code>models</code>, <code>routers</code> and <code>schemas</code> identify regular packages. They are empty.</p>
+<h4>Understand the code</h4><pre><code>from app.models import user</code></pre><ol class="walk"><li>In <code>backend/create_tables.py</code>, this import loads <code>backend/app/models/user.py</code>. When the class is defined, SQLAlchemy registers its table.</li></ol>
+<h4>How would I write it myself?</h4><p>Begin with one responsibility per file. Use <code>models</code> for stored rows, <code>schemas</code> for payload rules and <code>routers</code> for HTTP entry points. A tiny prototype can combine them, and the directory layout is a design choice.</p>
+<aside><h4>Common confusions</h4><p>Two files named <code>auth.py</code> can coexist in separate packages. Removing a package marker changes how Python treats the directory; modern Python may still recognize it as a namespace package.</p></aside></section>
+<section class="lesson" id="c2-2"><h3>Frontend tools and shared assets</h3>
+<h4>What is it?</h4><p>Vite is the tool that serves and bundles frontend source. ESLint checks the JavaScript and JSX for common problems.</p>
+<h4>Why do we need it?</h4><p>These tools let you edit React components and check the result consistently.</p>
+<h4>How does it work?</h4><p class="example">HTML loads the entry module → Vite resolves components, CSS and images → browser renders the app.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/index.html</code> provides the root element and loads <code>/src/main.jsx</code>. <code>package.json</code> declares scripts and libraries, and <code>package-lock.json</code> records resolved versions. <code>vite.config.js</code> activates the React plugin. <code>eslint.config.js</code> sets JS, browser and React rules.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Set up the HTML entry document and build tooling first. Put screens in <code>Pages</code>, shared UI in <code>components</code>, and imported artwork in <code>assets</code>. Remove an imported asset and the build loses the file it needs; remove the HTML entry and the app has no mounting document.</p>
+<aside><h4>Common confusions</h4><p><code>frontend/src/index.css</code> is global styling. <code>LandingPage.css</code> styles the landing layout. <code>Signup.css</code> styles both auth pages, and <code>Login.css</code> adds login-specific styles. CSS controls presentation; files using matching class names receive its rules.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c3">
+<header><p class="kicker">Chapter 03</p><h2>Python and FastAPI foundations</h2></header><p>Start with Python's building blocks before reading the application startup file.</p>
+<section class="lesson" id="c3-1"><h3>Inputs, functions, classes and imports</h3>
+<h4>What is it?</h4><p>A function is named work you can call. A class defines a kind of object. An instance is one object made from a class. An import makes a definition from another module available.</p>
+<h4>Why do we need it?</h4><p>These let you name work, reuse definitions, and give each piece clear inputs and outputs.</p>
+<h4>How does it work?</h4><p class="example">Practice: give a function a name → it returns a label. A class could represent a person, and two instances could hold two different names.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/core/security.py</code> defines functions. <code>backend/app/models/user.py</code> defines a class. <code>backend/main.py</code> imports a class and creates an instance.</p>
+<h4>Understand the code</h4><pre><code>def label(name):
+    return f"Hello, {name}"
+label("Demo")</code></pre><ol class="walk"><li>Practice: <code>def</code> names the function and declares one input.</li><li><code>return</code> gives the caller a value. The <code>f</code> string substitutes the name.</li><li>The last line calls the function. Defining it in line 1 did not run it.</li></ol>
+<h4>How would I write it myself?</h4><p>Write the input and expected output first. Give the function one job. Put reusable logic in a module and import it from the caller.</p>
+<aside><h4>Common confusions</h4><p>A class definition describes objects. It does not insert a database row. Python imports can run top-level statements as the module loads.</p></aside></section>
+<section class="lesson" id="c3-2"><h3>What starts FastAPI</h3>
+<h4>What is it?</h4><p>FastAPI is a Python library for building a server-side application that receives HTTP requests.</p>
+<h4>Why do we need it?</h4><p>A single application object gives the web server a place to send those requests.</p>
+<h4>How does it work?</h4><p class="example">Server process → imports the Python app object → app dispatches incoming requests.</p>
+<h4>Where is it in my project?</h4><p><code>backend/main.py</code> is the backend entry point. With its imports resolved, a server could load <code>main:app</code> from <code>backend</code>.</p>
+<h4>Understand the code</h4><pre><code>from fastapi import FastAPI
+from app.routers import home, emails, auth
+app = FastAPI(title="Raddvia AI")
+app.include_router(home.router)
+app.include_router(emails.router)
+app.include_router(auth.router)</code></pre><ol class="walk"><li>Import the class used to construct the application.</li><li>Import the modules that should provide routers. <code>home</code> and <code>emails</code> provide a welcome response and a placeholder empty inbox, respectively.</li><li>Construct the application and set its documentation title.</li><li>Mount the home endpoint.</li><li>Mount the email placeholder endpoint.</li><li>Mount the signup and login endpoints.</li></ol>
+<h4>How would I write it myself?</h4><p>Start with an app and a single working route group. Verify startup before adding more imports. An application object is required for the server. A separate router per feature is a design choice.</p>
+<aside><h4>Common confusions</h4><p>The FastAPI import can succeed while <code>main:app</code> still fails because of a later import. Removing <code>main.py</code> removes the current startup target.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c4">
+<header><p class="kicker">Chapter 04</p><h2>Routers, requests, and responses</h2></header><p>HTTP is a set of rules for requests and replies on the web. A request gives a method, a path and sometimes data. A response contains a status code and may carry data. An API is an agreement between programs. One HTTP endpoint is a particular method and path handled by the server.</p>
+<section class="lesson" id="c4-1"><h3>The auth router</h3>
+<h4>What is it?</h4><p>A router is a group of related request handlers. A handler is the function that answers one kind of request.</p>
+<h4>Why do we need it?</h4><p>A group gives authentication operations a common prefix and keeps the app entry file short.</p>
+<h4>How does it work?</h4><p class="example"><code>POST /auth/signup</code> creates accounts. <code>POST /auth/login</code> verifies credentials and issues a signed access token.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/routers/auth.py</code> defines the group. <code>backend/main.py</code> mounts it.</p>
+<h4>Understand the code</h4><pre><code>from fastapi import APIRouter
+
+router = APIRouter(
+    prefix="/auth",
+    tags=["Authentication"]
+)</code></pre><ol class="walk"><li><code>APIRouter</code> is the FastAPI class for route groups.</li><li>Blank line separates the import from setup.</li><li>Create the router instance.</li><li>Set the shared path prefix.</li><li>Set the documentation label.</li><li>Close the constructor call.</li></ol>
+<h4>How would I write it myself?</h4><p>Choose the method and path from the action. A decorator is an <code>@...</code> line that registers a function. The <code>@router.post('/signup')</code> decorator attaches the signup function, and <code>include_router</code> makes it reachable.</p>
+<aside><h4>Common confusions</h4><p>A prefix groups endpoints. It creates zero endpoints on its own. Removing this file breaks the existing import in <code>main.py</code>.</p></aside></section>
+<section class="lesson" id="c4-2"><h3>Reading the request and returning a result</h3>
+<h4>What is it?</h4><p>A body is data carried by the request. JSON is a text format for structured data. A status code is a short number that describes the result.</p>
+<h4>Why do we need it?</h4><p>The browser and server need a contract about what goes in and how to interpret the outcome.</p>
+<h4>How does it work?</h4><p class="example">Future contract: POST signup with JSON → 201 if saved, 409 if an existing address conflicts, or 422 if the request fails validation.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/schemas/auth.py</code> already describes request and response shapes. The router has no signup function.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Design the successful response and one failure at a time. Use GET for reading and POST for the proposed signup. A request might also have a path value like <code>7</code> in <code>/users/7</code>, or an option like <code>?page=2</code>.</p>
+<aside><h4>Common confusions</h4><p>The status belongs to the response. The submitted email belongs in the planned JSON body. Validating a shape alone does not establish that a user exists.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c5">
+<header><p class="kicker">Chapter 05</p><h2>Database architecture</h2></header><p>Imagine a notebook with one line for each Raddvia account. Every line has the same headings. A database gives that idea rules, reliable lookup and durable storage.</p><div class="flow"><span>One database file</span><span>users table</span><span>One row per account</span><span>Columns for account fields</span></div>
+<section class="lesson" id="c5-1"><h3>Database, table, row and key</h3>
+<h4>What is it?</h4><p>A database stores organized information. A table groups records of one kind. A row is one record, and a column is one piece of information about each record. A primary key identifies one row.</p>
+<h4>Why do we need it?</h4><p>Raddvia needs a durable place to look up an account by email and keep its password verification value.</p>
+<h4>How does it work?</h4><p class="example">Imagine row ID 7 with a name and an email. Another row can have the same name. ID 7 identifies precisely one row.</p>
+<h4>Where is it in my project?</h4><p><code>backend/raddvia.db</code> contains a <code>users</code> table. A read-only inspection confirmed <code>id</code>, <code>name</code>, <code>email</code>, <code>password_hash</code>, and <code>created_at</code>.</p>
+<h4>Understand the code</h4><pre><code>SELECT name, email
+FROM users
+WHERE id = 7;</code></pre><ol class="walk"><li>SQL is the language used to talk to this database. Select these two columns.</li><li>Read the <code>users</code> table.</li><li>Return the row that matches the example ID if it exists.</li></ol>
+<h4>How would I write it myself?</h4><p>List the fields needed after a restart. Choose an ID and a uniqueness rule for email. Use SQLite here because the account data can live in a local file for development.</p>
+<aside><h4>Common confusions</h4><p>A database file and a Python class are different things. بالعربي اللبناني: الجدول متل لائحة، كل سطر حساب وكل عمود معلومة.</p></aside></section>
+<section class="lesson" id="c5-2"><h3>Creating tables</h3>
+<h4>What is it?</h4><p>A table setup script asks the database to create the structures the mapped classes describe.</p>
+<h4>Why do we need it?</h4><p>You need actual storage before writing rows. A separate script makes initialization explicit.</p>
+<h4>How does it work?</h4><p class="example">Import the model → collect its table definition → ask SQLite to create missing tables.</p>
+<h4>Where is it in my project?</h4><p><code>backend/create_tables.py</code> lives at the backend root so it can be run on its own.</p>
+<h4>Understand the code</h4><pre><code>from sqlalchemy import inspect
+from app.database.base import Base, engine
+from app.models import user
+Base.metadata.create_all(bind=engine)
+print("Created database tables:")
+print(inspect(engine).get_table_names())</code></pre><ol class="walk"><li>Import SQLAlchemy's inspection helper.</li><li>Get the registry of table definitions and the engine that connects to the database.</li><li>Load the model and register its table in that registry.</li><li>Create missing mapped tables using the engine.</li><li>Print a heading.</li><li>Read and print the database's current table names.</li></ol>
+<h4>How would I write it myself?</h4><p>Write the model first, import it before creating tables, then inspect the database structure. Use a migration, a recorded database change, when existing tables need to evolve.</p>
+<aside><h4>Common confusions</h4><p><code>create_all()</code> can initialize missing tables and generally leaves existing structures alone. Removing the script takes away the current setup command, while an existing database file remains.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c6">
+<header><p class="kicker">Chapter 06</p><h2>Base, Models, Schemas, Engine, and Session</h2></header><div class="flow"><span>Request schema checks input</span><span>Model describes columns</span><span>Session groups database work</span><span>Engine connects to SQLite</span></div><p>This shows how the backend layers cooperate. The implemented auth endpoints use these pieces through the request-scoped session in <code>database/session.py</code>.</p>
+<section class="lesson" id="c6-1"><h3>Engine and Base</h3>
+<h4>What is it?</h4><p>An engine is SQLAlchemy's connection setup. A database connection is the channel for SQL. Base is the shared parent for classes mapped to tables. Its metadata is the collection of their table definitions.</p>
+<h4>Why do we need it?</h4><p>Database setup belongs in one place so the model and table script agree on the database and registry.</p>
+<h4>How does it work?</h4><p class="example">Think of the engine as the address and connection setup. Think of Base as the shared folder of table blueprints.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/database/base.py</code> provides both to other Python files.</p>
+<h4>Understand the code</h4><pre><code>from pathlib import Path
+from sqlalchemy import create_engine
+from sqlalchemy.orm import DeclarativeBase
+BACKEND_DIR = Path(__file__).resolve().parents[2]
+DATABASE_URL = f"sqlite:///{(BACKEND_DIR / 'raddvia.db').as_posix()}"
+engine = create_engine(DATABASE_URL)
+class Base(DeclarativeBase):
+    pass</code></pre><ol class="walk"><li>Import file path tools.</li><li>Import the engine constructor.</li><li>Import the SQLAlchemy class that supports mapping.</li><li>Start from <code>base.py</code> and go back to <code>backend</code>.</li><li>Build the connection URL for the SQLite file.</li><li>Set up the engine. It can open connections when work is requested.</li><li>Make a shared parent class for mappings.</li><li>Keep the inherited behavior without adding class code.</li></ol>
+<h4>How would I write it myself?</h4><p>Decide where the data goes first. Derive a stable path, create an engine, and make one project Base. Use the same Base in each model you want the setup script to discover.</p>
+<aside><h4>Common confusions</h4><p>Creating the engine is different from creating a table. Removing this module breaks imports in the model and setup script.</p></aside></section>
+<section class="lesson" id="c6-2"><h3>Model and mapped columns</h3>
+<h4>What is it?</h4><p>A database model describes how a Python class maps to a table. SQLAlchemy is an ORM, a library that relates objects to rows.</p>
+<h4>Why do we need it?</h4><p>A model gives your Python code names for fields and gives the database column rules.</p>
+<h4>How does it work?</h4><p class="example">A <code>User</code> object can hold a name. A saved user is represented by a row with that name in <code>users</code>.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/models/user.py</code> imports project Base and mapping tools. <code>create_tables.py</code> loads it.</p>
+<h4>Understand the code</h4><pre><code>class User(Base):
+    __tablename__ = "users"
+    id: Mapped[int] = mapped_column(primary_key=True)
+    name: Mapped[str] = mapped_column(String(100), nullable=False)
+    email: Mapped[str] = mapped_column(String(320), unique=True, index=True, nullable=False)
+    password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, server_default=func.now(), nullable=False)</code></pre><ol class="walk"><li>Inherit mapping behavior from Base.</li><li>Map the class to <code>users</code>.</li><li>Use an integer ID to identify a row.</li><li>Declare a required name column.</li><li>Require a unique email and an index for lookup.</li><li>Require a stored verification value. Raw credentials belong outside persistent storage.</li><li>Let the database supply the creation time.</li></ol>
+<h4>How would I write it myself?</h4><p>Write the persistent fields on paper first. Choose the primary key and database constraints. Include UI-only fields only if there is a clear storage purpose. Check the table after initialization.</p>
+<aside><h4>Common confusions</h4><p><code>Mapped</code> describes Python-side types and mapping. SQLite does not enforce every declared <code>VARCHAR</code> length, so validate input at the API boundary too. Removing this model breaks the setup script's import.</p></aside></section>
+<section class="lesson" id="c6-3"><h3>Schema and Pydantic BaseModel</h3>
+<h4>What is it?</h4><p>A schema describes data shape. Here it means the API's expected input or output. Pydantic's <code>BaseModel</code> is a parent class that gives Python classes validation behavior.</p>
+<h4>Why do we need it?</h4><p>Incoming fields and saved columns often differ. Signups receive a submitted password, while public responses contain ID, name and email.</p>
+<h4>How does it work?</h4><p class="example">Signup input → name, email and submitted password. Stored row → verification hash. Response → public fields.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/schemas/auth.py</code> imports <code>BaseModel</code>, <code>EmailStr</code> and <code>Field</code>. The signup and login routes use the input schemas, and login also uses <code>LoginResponse</code>.</p>
+<h4>Understand the code</h4><pre><code>class SignupRequest(BaseModel):
+    name: str = Field(min_length=1, max_length=100)
+    email: EmailStr
+    password: str = Field(min_length=8)
+class LoginRequest(BaseModel):
+    email: EmailStr
+    password: str = Field(min_length=1)
+class LoginResponse(BaseModel):
+    access_token: str
+    token_type: str = "bearer"
+class UserResponse(BaseModel):
+    id: int
+    name: str
+    email: EmailStr</code></pre><ol class="walk"><li>Declare the signup input validator.</li><li>Require a name with length from 1 to 100.</li><li>Validate email format using Pydantic's EmailStr support.</li><li>Require at least eight characters for signup.</li><li>Declare a separate login contract.</li><li>Validate the login email format.</li><li>Require a non-empty submitted login password.</li><li>Declare the login response.</li><li>Require the signed token as text.</li><li>Default the token type to bearer.</li><li>Declare the public user shape.</li><li>Return the numeric user identifier.</li><li>Return the name.</li><li>Return the email.</li></ol>
+<h4>How would I write it myself?</h4><p>Describe what each caller sends and what each caller may see. Put shared validation rules here, then connect the classes to handlers when you add routes. The <code>schemas/</code> directory is a design choice.</p>
+<aside><h4>Common confusions</h4><p>SQLAlchemy Base builds database mappings. Pydantic BaseModel validates data shapes. بالعربي اللبناني: هون الـ Model بيحدّد شو بينحفظ، والـ Schema بتحدّد شو بيفوت أو بيطلع. Removing the file currently removes the prepared contracts.</p></aside></section>
+<section class="lesson" id="c6-4"><h3>Database session and transaction</h3>
+<h4>What is it?</h4><p>A session coordinates reads and writes through the engine. A transaction groups a set of database changes so they can be saved together or abandoned.</p>
+<h4>Why do we need it?</h4><p>A signup should either finish storing the account or report the failure without leaving half-finished work.</p>
+<h4>How does it work?</h4><p class="example">Open a session → schedule a new user → commit → close.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/database/session.py</code> provides <code>get_db()</code>. It opens a session, yields it to FastAPI, and closes it when the request finishes. The following example shows how the registration service uses that session.</p>
+<h4>Understand the code</h4><pre><code>with Session(engine) as db:
+    db.add(new_user)
+    db.commit()</code></pre><ol class="walk"><li>Open a SQLAlchemy session connected through the engine. The context closes it when the block ends.</li><li>Schedule the prepared model object for insertion.</li><li>Commit so the changes become durable. Handle failures and roll back where appropriate.</li></ol>
+<h4>How would I write it myself?</h4><p>Choose a clear lifetime. For an HTTP handler a session per request is a common choice. Verify persistence with a new session, and test the failure path separately.</p>
+<aside><h4>Common confusions</h4><p>A database session manages database work. A login session would represent a signed-in user across requests. Both auth routes request a database session with <code>Depends(get_db)</code>.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c7">
+<header><p class="kicker">Chapter 07</p><h2>Signup and Login</h2></header><div class="flow"><span>Type in form</span><span>React state updates</span><span>Validate locally</span><span>Show field feedback or call FastAPI</span></div>
+<section class="lesson" id="c7-1"><h3>Signup form validation and feedback</h3>
+<h4>What is it?</h4><p>The signup page checks its fields before calling the signup API. A reusable alert displays overall feedback, while a field error appears beside the field that needs attention.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/src/Pages/Signup.jsx</code> owns form values, errors and submission. It imports <code>validateSignup</code> from <code>utils/authValidation.js</code>, <code>signupUser</code> from <code>services/auth.js</code>, and <code>FormAlert</code> and <code>FieldError</code> from <code>components/FormFeedback.jsx</code>. The feedback component imports <code>FormFeedback.css</code>. Signup keeps its layout and input-wrapper styling in <code>Pages/Signup.css</code>.</p>
+<h4>Understand the submit flow</h4><pre><code>const validationErrors = validateSignup({ name, email, password, confirmPassword, acceptedTerms });
+setErrors(validationErrors);
+if (Object.keys(validationErrors).length &gt; 0) return;
+await signupUser({ name: name.trim(), email: email.trim(), password });</code></pre><ol class="walk"><li>Pass all five signup values into the shared validator.</li><li>Save any field messages so React can render them.</li><li>Return before making a request when validation found a problem.</li><li>Send only valid signup details through the existing service.</li><li>On HTTP 409, show the server message in the alert and under the email input. On HTTP 422, show returned field errors. A connection failure appears in the alert.</li><li>On success, navigate to <code>/login</code> with a notice.</li></ol>
+<h4>Accessible field feedback</h4><p>Invalid inputs set <code>aria-invalid</code> and point to their <code>FieldError</code> through <code>aria-describedby</code>. The visual error class belongs on the styled <code>.signup-input</code> wrapper because that wrapper draws the visible border around the icon and input. <code>noValidate</code> lets the app's validator display consistent messages rather than browser popups.</p>
+<p><strong>Quick exercise.</strong> Why does the email error class go on the wrapper instead of just the input?</p></section>
+<section class="lesson" id="c7-2"><h3>Password hashing and verification</h3>
+<h4>What is it?</h4><p>A password hash is a value used to check whether a later submission matches. A salt is random input that makes identical passwords produce different stored results. PBKDF2 repeats a calculation many times to make guessing more expensive.</p>
+<h4>Why do we need it?</h4><p>A future login must verify the submitted password while the database only keeps a verification value.</p>
+<h4>How does it work?</h4><p class="example">Signup would combine input and salt → store encoded result. Login would use the stored salt and settings → recompute and compare.</p>
+<h4>Where is it in my project?</h4><p><code>backend/app/core/security.py</code> uses Python's standard <code>secrets</code>, <code>hashlib</code>, <code>base64</code> and <code>hmac</code> modules. The auth service uses these helpers for both API routes.</p>
+<h4>Understand the code</h4><pre><code>salt = secrets.token_bytes(16)
+hashed = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, ITERATIONS)
+salt_text = base64.b64encode(salt).decode()
+hash_text = base64.b64encode(hashed).decode()
+return f"pbkdf2_sha256${ITERATIONS}${salt_text}${hash_text}"</code></pre><ol class="walk"><li>Generate 16 random salt bytes.</li><li>Derive a hash using SHA-256 and the file's 600,000-iteration setting.</li><li>Encode the salt as text so the stored string can carry it.</li><li>Encode the derived bytes as text.</li><li>Join the algorithm name, iteration count, salt and result into a format verification can parse.</li></ol>
+<h4>How would I write it myself?</h4><p>Give the two helpers a clear contract. Create the stored value in one function; in the other, split the stored fields, reject unknown algorithms or values outside the set limits, decode and check lengths, derive again, then compare with <code>hmac.compare_digest</code>. Check a matching input, a different input and malformed stored values without documenting real credentials.</p>
+<aside><h4>Common confusions</h4><p>Base64 is encoding. PBKDF2 does the hard-to-reverse work. The verifier returns <code>False</code> for invalid formats it handles. Removing this file removes these prepared helpers. بالعربي اللبناني: منخزّن نتيجة التحقق، وكلمة السر نفسها بتضل برا قاعدة البيانات.</p></aside></section>
+<section class="lesson" id="registration-service"><h3>Registration service</h3>
+<h4>What is it?</h4><p>A service is a Python module that carries out an application action. Here, <code>register_user</code> saves an account when called with a database session and validated signup data.</p>
+<h4>Why do we need it?</h4><p>Putting registration rules in a service makes it possible to test account creation directly. A future FastAPI handler can focus on HTTP requests and responses.</p>
+<h4>How does it work?</h4><div class="flow"><span>SignupRequest + Session</span><span>Normalize and check email</span><span>Hash password</span><span>Commit and reload User</span></div>
+<h4>Where is it in my project?</h4><p><code>backend/app/services/__init__.py</code> marks the package. <code>backend/app/services/auth.py</code> imports the <code>User</code> model, the <code>SignupRequest</code> schema, the password helper, and SQLAlchemy query and session tools. The signup handler calls it and maps duplicate emails to HTTP 409.</p>
+<h4>Understand the code</h4><ol class="walk">
+<li><code>class EmailAlreadyRegisteredError(Exception)</code> names the duplicate-email outcome so a caller can handle it separately.</li>
+<li><code>str(data.email).strip().lower()</code> normalizes the address. <code>select(User).where(...)</code> builds the lookup, and <code>db.scalar(...)</code> returns the matching user if present.</li>
+<li>The early <code>raise</code> exits if that email already exists.</li>
+<li><code>User(...)</code> creates the Python object with a trimmed name and a password hash. <code>db.add(new_user)</code> schedules the insert.</li>
+<li><code>db.commit()</code> saves the changes. If a database rule is violated, <code>db.rollback()</code> clears the failed transaction before the service checks for the email again. It raises the duplicate error if it finds a row, and re-raises the original error otherwise.</li>
+<li><code>db.refresh(new_user)</code> reads generated values from the database. <code>return new_user</code> gives the caller the saved model.</li></ol>
+<h4>How would I write it myself?</h4><p>Start with a validated input and a session supplied by the caller. Build one success path, then handle duplicate email at lookup and commit. Test with a temporary database by calling the service twice for the same normalized address.</p>
+<aside><h4>Common confusions</h4><p>The lookup gives early feedback. The database's unique email rule protects against two requests passing the lookup at the same time. بالعربي اللبناني: ممكن طلبين يمرقوا سوا، بس قاعدة البيانات بتمنع تكرار الإيميل.</p></aside></section>
+<section class="lesson" id="c7-3"><h3>Login screen and authentication</h3>
+<h4>What is it?</h4><p>Authentication means establishing who is making a request. Login is how a returning user proves account ownership. Authorization decides what that user may access.</p>
+<h4>Why do we need it?</h4><p>The app must recognize who owns a mailbox before allowing access to it.</p>
+<h4>How does it work?</h4><p class="example">The browser displays the login form at <code>/login</code>. After signup, the form also displays the confirmation carried by navigation. On submit, FastAPI verifies credentials and returns a signed token. Keeping the user signed in across requests is planned.</p>
+<h4>Where is it in my project?</h4><p><code>App.jsx</code> selects <code>frontend/src/Pages/Login.jsx</code> for <code>/login</code>. <code>Signup.jsx</code> passes the optional notice, and <code>services/api.js</code> sends submitted credentials to FastAPI.</p>
+<h4 id="login-render">Read the browser location before using it</h4><pre><code>const location = useLocation();
+const [message, setMessage] = useState(
+  location.state?.notice || ""
+);</code></pre><ol class="walk"><li>Call React Router's <code>useLocation()</code> to get the current URL and any data passed when navigating. Save that object in <code>location</code> before reading it.</li><li>Use React's <code>useState</code> to keep the message the form displays.</li><li>Read the signup notice if navigation supplied one. Use an empty string when opening the URL directly.</li><li>Close the state initializer. Later, <code>setMessage</code> can update the display after a form submission.</li></ol>
+<h4>How would I write it myself?</h4><p>Import <code>useLocation</code> from <code>react-router</code>, call it near the top of <code>Login</code>, then initialize the message. Check the form by opening <code>/login</code> directly and by arriving with a signup notice. Reading a local <code>const</code> before its declaration runs throws a JavaScript <code>ReferenceError</code> and interrupts rendering.</p>
+<p><strong>Quick exercise.</strong> What does the form display when the URL is opened directly and there is no navigation state?</p>
+<h4>Login validation and response feedback</h4><p><code>Login.jsx</code> uses <code>validateLogin</code> before calling <code>loginUser</code>. It renders <code>FieldError</code> for invalid email and password, and uses <code>FormAlert</code> for the signup notice, HTTP 401 and other request results. A successful response produces a green message. The returned token stays in the function's local response value and is not saved in browser storage. Persistent sign-in is future work.</p><pre><code>const validationErrors = validateLogin({ email, password });
+setErrors(validationErrors);
+if (Object.keys(validationErrors).length &gt; 0) return;
+const data = await loginUser({ email: email.trim(), password });
+setMessageType("success");</code></pre><ol class="walk"><li>Check email and password with the shared browser validator.</li><li>Show local field messages and stop early when invalid.</li><li>Send valid credentials to FastAPI through the auth service.</li><li>Set the alert to success after a token is returned. The code does not persist the token or navigate to a protected page.</li></ol>
+<p><strong>Quick exercise.</strong> Where does the successful login token live after <code>loginUser</code> returns?</p>
+<aside><h4>Common confusions</h4><p>The Remember Me toggle is local UI state. Provider and password-reset buttons only set messages. Removing this file breaks the <code>/login</code> screen.</p></aside></section>
+<section class="lesson" id="login-api"><h3>Login API and signed access tokens</h3>
+<h4>What is it?</h4><p><code>POST /auth/login</code> checks credentials and issues a JSON Web Token (JWT). A JWT carries claims, meaning facts such as whom it identifies and when it expires. Signing allows a server to detect changes to those facts.</p>
+<h4>Why do we need it?</h4><p>A later request can send the token instead of the password. بالعربي اللبناني: بعد ما يتأكد السيرفر من كلمة السر، بيعطيك توكن مؤقّت.</p>
+<h4>How does it work?</h4><div class="flow"><span>Validate request</span><span>Find SQLite user</span><span>Verify password hash</span><span>Sign access token</span></div>
+<h4>Where is it in my project?</h4><p><code>schemas/auth.py</code> checks the input and defines the reply. <code>routers/auth.py</code> gets the database session from <code>get_db</code>, calls <code>services/auth.py</code>, and maps either credential failure to the same 401 response. The service normalizes the email, queries SQLite, and calls <code>core/security.py</code> to verify the submitted password.</p>
+<h4>Understand the code</h4><p>The new <code>backend/app/core/tokens.py</code> uses python-dotenv to load <code>backend/.env</code> and PyJWT to sign the token.</p><pre><code>secret = os.getenv("JWT_SECRET_KEY")
+if not secret:
+    raise RuntimeError("JWT_SECRET_KEY is not configured")
+expiration = datetime.now(timezone.utc) + timedelta(minutes=ACCESS_TOKEN_MINUTES)
+payload = {"sub": str(user_id), "exp": expiration}
+return jwt.encode(payload, secret, algorithm=ALGORITHM)</code></pre>
+<ol class="walk"><li>Read the local signing key.</li><li>Check that it exists.</li><li>Stop issuance if configuration is missing.</li><li>Set the expiration 30 minutes ahead using UTC.</li><li>Put the user ID in <code>sub</code> and expiration in <code>exp</code>.</li><li>Sign the claims using HS256. The router returns the result as a bearer token.</li></ol>
+<h4>How would I write it myself?</h4><p>Install PyJWT and python-dotenv in the backend environment. Build the lookup and password check first. Add issuance with a local signing key. Test valid credentials for 200 and a token, wrong or unknown credentials for 401, and malformed input for 422.</p>
+<aside><h4>Common confusions</h4><p>Signing protects integrity. The token claims remain readable. The backend issues tokens today. React integration and verification on protected endpoints are later steps.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c8">
+<header><p class="kicker">Chapter 08</p><h2>React components, props, and state</h2></header><p>React builds screens by calling functions that describe what the browser should show. In Raddvia you can see two patterns side by side: feature cards get data from their parent, and forms remember data as you type.</p>
+<section class="lesson" id="c8-1"><h3>Components, JSX and props</h3>
+<h4>What is it?</h4><p>A component is a reusable piece of UI. JSX is the tag-like syntax used to describe UI inside JavaScript. Props are values a parent passes to a child.</p>
+<h4>Why do we need it?</h4><p>One feature card layout can render five different sets of text and icons.</p>
+<h4>How does it work?</h4><p class="example">Features owns the list → FeatureCard receives icon, title and text → React renders an article.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/src/Pages/Features.jsx</code> imports <code>frontend/src/components/FeatureCard.jsx</code>. LandingPage renders the Features section.</p>
+<h4>Understand the code</h4><pre><code>{features.map(({ icon, title, text }) =&gt; (
+  &lt;FeatureCard key={title} icon={icon} title={title} text={text} /&gt;
+))}</code></pre><ol class="walk"><li>Walk the array and take three fields from each entry.</li><li>Render one child, pass its inputs, and give React a stable key for this list.</li><li>Close the mapping and JSX expression.</li></ol>
+<h4>How would I write it myself?</h4><p>Draw one card, build it once, choose three props, then render the list. In FeatureCard the destructured parameter reads props, <code>icons[icon]</code> selects the drawing, and braces display the title and text.</p>
+<aside><h4>Common confusions</h4><p>React uses <code>key</code> for list identity. It is not one of the card's ordinary props. Removing FeatureCard breaks the Features import. Removing Features breaks the landing page import.</p></aside></section>
+<section class="lesson" id="c8-2"><h3>State, change, and submit events</h3>
+<h4>What is it?</h4><p>State is information React remembers from one render to the next. An event tells your code that the user did something.</p>
+<h4>Why do we need it?</h4><p>The signup and login pages need to remember typed text and whether password fields are visible.</p>
+<h4>How does it work?</h4><p class="example">Type a character → <code>onChange</code> reads the browser input → setter updates state → React shows the current value.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/src/Pages/Signup.jsx</code> uses <code>useState</code> in the page and <code>FieldIcon</code> for icon markup. Login follows the same form pattern.</p>
+<h4>Understand the code</h4><pre><code>const [email, setEmail] = useState("");
+value={email}
+onChange={(event) =&gt; setEmail(event.target.value)}</code></pre><ol class="walk"><li>Start email as an empty string and get its updater.</li><li>Display the state value in the field.</li><li>When the input changes, store the new browser value.</li></ol>
+<h4>How would I write it myself?</h4><p>Start with one controlled input, meaning React provides the value. Add a submit handler after typing works. Then add password confirmation, visibility booleans and a feedback message. <code>FieldIcon</code> selects an icon from its <code>type</code> prop, so icons stay separate from validation.</p>
+<aside><h4>Common confusions</h4><p>A state setter manages what's on screen. A database session groups backend reads and writes. React values in these forms disappear on full reload.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c9">
+<header><p class="kicker">Chapter 09</p><h2>React Router and frontend pages</h2></header><div class="flow"><span>index.html</span><span>main.jsx</span><span>App.jsx</span><span>Page selected by URL</span></div>
+<section class="lesson" id="c9-1"><h3>Mounting the app and selecting a page</h3>
+<h4>What is it?</h4><p>Mounting means putting React inside an HTML element. React Router chooses a component for the browser path.</p>
+<h4>Why do we need it?</h4><p>One browser app can provide distinct URLs for the landing, signup and login screens.</p>
+<h4>How does it work?</h4><p class="example">Open <code>/login</code> → React selects the login component → the browser displays that form.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/index.html</code> provides <code>id="root"</code>. <code>frontend/src/main.jsx</code> imports <code>createRoot</code>, <code>StrictMode</code>, <code>App</code> and <code>index.css</code>. <code>frontend/src/App.jsx</code> imports React Router and the three pages.</p>
+<h4>Understand the code</h4><pre><code>createRoot(document.getElementById('root')).render(/* App inside StrictMode */)
+&lt;BrowserRouter&gt;
+  &lt;Routes&gt;
+    &lt;Route path="/" element={&lt;LandingPage /&gt;} /&gt;
+    &lt;Route path="/signup" element={&lt;Signup /&gt;} /&gt;
+    &lt;Route path="/login" element={&lt;Login /&gt;} /&gt;
+  &lt;/Routes&gt;
+&lt;/BrowserRouter&gt;</code></pre><ol class="walk"><li>Find the HTML container and render the React app. The comment condenses the actual StrictMode wrapper.</li><li>Make the browser location available to the routing components.</li><li>Group possible matches.</li><li>Select the landing screen at <code>/</code>.</li><li>Select Signup at <code>/signup</code>.</li><li>Select Login at <code>/login</code>.</li><li>Close the match group.</li><li>Close the browser routing context.</li></ol>
+<h4>How would I write it myself?</h4><p>Mount a small App first. Add one route per actual screen. Use the auth pages' <code>Link</code> components for in-app navigation. Removing main.jsx prevents mounting. Removing App.jsx removes the current route map.</p>
+<aside><h4>Common confusions</h4><p>A React route selects UI. An HTTP route chooses a server handler. StrictMode helps expose problems in development and is separate from routing.</p></aside></section>
+<section class="lesson" id="c9-2"><h3>Landing sections and navigation</h3>
+<h4>What is it?</h4><p>A page component assembles a screen. A smaller component or section owns a specific piece.</p>
+<h4>Why do we need it?</h4><p>Separating the landing, navbar and features lets you change one part without digging through the full screen.</p>
+<h4>How does it work?</h4><p class="example">Navbar Features link → <code>#features</code> → features section. See Demo → <code>#demo</code> → dashboard image.</p>
+<h4>Where is it in my project?</h4><p><code>frontend/src/Pages/LandingPage.jsx</code> imports Navbar, Features, Dashboard.png and LandingPage.css. <code>frontend/src/components/Navbar.jsx</code> supplies fragment links.</p>
+<h4>Understand the code</h4><pre><code>&lt;a href="#demo" className="btn btn-outline"&gt;&lt;span className="play-icon" aria-hidden="true" /&gt;See Demo&lt;/a&gt;</code></pre><ol class="walk"><li>This link jumps within the same document to the element with the <code>demo</code> ID. The small span is only a decorative icon.</li></ol>
+<h4>How would I write it myself?</h4><p>Build the hero first, then extract the navbar and repeated cards. Give section links real IDs and click them manually. The hero's signup CTA uses <code>/signup</code>, while the Navbar's <code>#get-started</code>, pricing and contact links currently have no matching targets.</p>
+<aside><h4>Common confusions</h4><p>A fragment like <code>#demo</code> scrolls within the page. Dashboard.png can illustrate a future interface but has no interactive inbox behavior.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c10">
+<header><p class="kicker">Chapter 10</p><h2>Communication between React and FastAPI</h2></header><p>The missing connection is small enough to draw. Each arrow will become one thing you can verify.</p><div class="flow"><span>React form</span><span>HTTP request</span><span>FastAPI handler</span><span>Database transaction</span><span>HTTP response</span></div>
+<section class="lesson" id="c10-1"><h3>A future signup request</h3>
+<h4>What is it?</h4><p><code>fetch()</code> is the browser function for making HTTP requests. Serialization turns a JavaScript value into text that can travel to the server.</p>
+<h4>Why do we need it?</h4><p>The frontend and backend need to send and receive data through an agreed contract.</p>
+<h4>How does it work?</h4><p class="example">Future: form values become JSON, FastAPI reads them with <code>SignupRequest</code>, then React reads public account data or an error.</p>
+<h4>Where is it in my project?</h4><p>Today, the submit handler in <code>frontend/src/Pages/Signup.jsx</code> stops after local validation, while <code>backend/app/routers/auth.py</code> already exposes the backend signup endpoint.</p>
+<h4>Understand the code</h4><pre><code>const response = await fetch(`${apiOrigin}/auth/signup`, {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify(formData),
+});
+if (!response.ok) throw new Error("Signup failed");</code></pre><ol class="walk"><li>Future snippet: start an HTTP request at the configured backend origin.</li><li>Tell the server this is a submission.</li><li>Describe the body format.</li><li>Convert the agreed fields into JSON.</li><li>Close the request options and wait for the response.</li><li>Treat unsuccessful HTTP status codes as failures.</li></ol>
+<h4>How would I write it myself?</h4><p>First make a server handler respond correctly to a direct request. Then add the browser call. Watch Chrome's Network panel for path, method, status and response. If the browser and API run on different origins, configure CORS, meaning the API tells the browser which origins may read responses.</p>
+<aside><h4>Common confusions</h4><p>A resolved <code>fetch</code> promise can still carry 409 or 422. Cross-origin permission is separate from authentication. This snippet is future work.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c11">
+<header><p class="kicker">Chapter 11</p><h2>How the project's features work together</h2></header><table><thead><tr><th>Action</th><th>What happens today</th><th>Where to look</th></tr></thead><tbody><tr><td>Open home</td><td>React selects LandingPage, which renders Navbar, hero and Features.</td><td><a href="#c9">Page selection</a></td></tr><tr><td>Review features</td><td>Five cards show copy and icons from a list.</td><td><a href="#c8">Props and cards</a></td></tr><tr><td>Use signup</td><td>Inputs update state and the handler reports local validation.</td><td><a href="#c7">Signup and login</a></td></tr><tr><td>Use login</td><td>The form submits credentials to FastAPI and displays the result.</td><td><a href="#c7-3">Login screen</a></td></tr><tr><td>Initialize data</td><td>The setup script can create missing mapped tables. The local users table exists.</td><td><a href="#c5-2">Table setup</a></td></tr><tr><td>Connect email or generate a reply</td><td>The UI describes the features. Provider actions show messages and the demo is an image.</td><td><a href="#c1-2">Current inventory</a></td></tr></tbody></table>
+<section class="lesson" id="c11-1"><h3>Tracing ownership of a change</h3>
+<h4>What is it?</h4><p>Ownership means knowing which part is responsible for a decision or data value.</p>
+<h4>Why do we need it?</h4><p>You can change behavior at its source and check which callers depend on it.</p>
+<h4>How does it work?</h4><p class="example">Change a card description → edit Features data. Change every card layout → edit FeatureCard. Change public user fields → edit the API response schema before wiring a handler.</p>
+<h4>Where is it in my project?</h4><p>Compare <code>Features.jsx</code>, <code>FeatureCard.jsx</code>, and <code>backend/app/schemas/auth.py</code>.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Follow the call or import in both directions. Then change one source of truth and test the normal entry point. For form work, check direct navigation and the link from the other auth page.</p>
+<aside><h4>Common confusions</h4><p>Editing an image does not implement the behavior it depicts. Shared layout belongs in shared styles or components, while feature content belongs in its list.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section>
+<section class="chapter" id="c12">
+<header><p class="kicker">Chapter 12</p><h2>How I could rebuild Raddvia AI independently</h2></header><p>Build one vertical slice at a time. A vertical slice is one user action traced through every layer it needs. A landing-page jump needs only the browser. Real signup needs a screen, an API and durable storage.</p><table><thead><tr><th>Step</th><th>Decision</th><th>How to check it</th></tr></thead><tbody><tr><td>1 · Mount React</td><td>Render one landing component inside the HTML root. Keeping the boot code tiny is a design choice.</td><td>Open the root route and inspect its heading.</td></tr><tr><td>2 · Render repeatable UI</td><td>Move repeated markup into FeatureCard and pass data as props.</td><td>Change one list entry and see only its card content change.</td></tr><tr><td>3 · Add form pages</td><td>Use URL routes for signup and login. Keep typing state and feedback in React.</td><td>Check both URLs and each local validation branch.</td></tr><tr><td>4 · Set up backend storage</td><td>Define persistent fields, map them, and initialize SQLite. Keep one engine and one mapping registry.</td><td>Inspect the database schema without printing account data.</td></tr><tr><td>5 · Prepare request rules</td><td>Define input and output separately. Protect stored credentials with the existing helper.</td><td>Check invalid email and short signup input. Check hash verification with disposable test data.</td></tr><tr><td>6 · Signup API and future browser hookup</td><td>The signup handler already uses a request-scoped database session. Connect the browser in a later step.</td><td>Check valid and duplicate signup, transaction results, and response fields.</td></tr><tr><td>7 · Login API and future browser hookup</td><td>The API verifies credentials and issues a signed token. Connect the browser and verify tokens on protected endpoints in later steps.</td><td>Check success, failure, expiry and access boundaries.</td></tr><tr><td>8 · Future: mailbox and replies</td><td>Start with permission to read one mailbox. Add one message list before any AI draft workflow.</td><td>Verify ownership and render a real list before requesting a draft for one test message.</td></tr></tbody></table>
+<section class="lesson" id="c12-1"><h3>What is required and what you can choose</h3>
+<h4>What is it?</h4><p>A requirement is something the behavior needs. A design choice is one way to meet it.</p>
+<h4>Why do we need it?</h4><p>This distinction helps you rebuild from understanding instead of copying a folder tree.</p>
+<h4>How does it work?</h4><p class="example">If an account must survive restarts, you need durable storage. Storing it in a local SQLite file is one choice. Grouping auth endpoints in <code>routers/auth.py</code> is another.</p>
+<h4>Where is it in my project?</h4><p>Use the existing decisions in <a href="#c2">the project tree</a> and <a href="#c6">the database chapter</a> as your examples.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>Write one sentence for the goal, list the input, list data that must survive, choose the smallest place for each responsibility, and name one success and one failure to check before coding.</p>
+<aside><h4>Common confusions</h4><p>Adding a module is useful when it has clear work. The empty session file is a placeholder. It does not create a session.</p></aside></section>
+<section class="lesson" id="c12-2"><h3>Keeping this book current</h3>
+<h4>What is it?</h4><p>This is the single maintained explanation book for Raddvia AI.</p>
+<h4>Why do we need it?</h4><p>The code and the explanation should describe the same project as it changes.</p>
+<h4>How does it work?</h4><p class="example">After changing signup → update its file walkthrough → update its journey and status → verify both contents links.</p>
+<h4>Where is it in my project?</h4><p><code>docs/RADDVIA_BOOK.html</code> is the book you open in Chrome.</p>
+<h4>Understand the code</h4><p>Follow the linked files or walkthrough to see the current code path.</p>
+<h4>How would I write it myself?</h4><p>For each meaningful feature or architecture change, record what was built, why, new file roles, communication between files, important lines, and how to rebuild it. Update headings and internal links in this same file.</p>
+<aside><h4>Common confusions</h4><p>Keep future examples clearly labeled until the code implements them. Keep private data and credentials out of the book.</p></aside></section>
+<a class="back" href="#contents">↑ Back to contents</a></section></main>
+<footer><p>Raddvia AI · Personal project book</p></footer>
+</body></html>

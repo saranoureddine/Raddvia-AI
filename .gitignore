@@ -1,0 +1,5 @@
+/docs/RADDVIA_STUDY_GUIDE.md
+/backend/.env
+/backend/.venv/
+/backend/raddvia.db
+/frontend/node_modules/

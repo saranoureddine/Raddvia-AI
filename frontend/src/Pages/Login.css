@@ -1,0 +1,131 @@
+
+/* LOGIN PAGE */
+
+/* Smooth page entrance */
+.login-container {
+  min-height: 720px;
+  animation: loginAppear 0.55s ease-out both;
+}
+
+.login-right {
+  justify-content: center;
+}
+
+/* Login fields */
+.login-form {
+  gap: 19px;
+}
+
+/* Password show/hide */
+.login-eye {
+  border: none;
+  background: transparent;
+  color: #1655ad;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px;
+}
+
+/* Remember me + forgot password */
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 2px;
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  color: #34466a;
+  cursor: pointer;
+}
+
+.login-remember input {
+  width: 19px;
+  height: 19px;
+  accent-color: #1455ad;
+  cursor: pointer;
+}
+
+.login-forgot {
+  border: none;
+  background: transparent;
+  color: #0865d5;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+}
+
+.login-forgot:hover {
+  text-decoration: underline;
+}
+
+/* Main button */
+.login-submit {
+  margin-top: 18px;
+}
+
+/* Interactive polish */
+.login-container .social-btn,
+.login-container .signup-submit {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+.login-container .social-btn:hover,
+.login-container .signup-submit:hover {
+  transform: translateY(-2px);
+}
+
+.login-container .signup-submit:hover {
+  box-shadow: 0 12px 25px rgba(13, 60, 142, 0.2);
+}
+
+/* Animation */
+@keyframes loginAppear {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .login-container {
+    min-height: 0;
+  }
+
+  .login-right {
+    padding: 32px 20px;
+  }
+
+  .login-options {
+    gap: 16px;
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .login-container {
+    animation: none;
+  }
+
+  .login-container .social-btn,
+  .login-container .signup-submit {
+    transition: none;
+  }
+}
